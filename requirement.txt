@@ -1,0 +1,8 @@
+langchain
+langchain_groq
+groq
+python-dotenv
+openai
+streamlit
+google-generativeai
+transformers
